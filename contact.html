@@ -44,15 +44,17 @@
         </h2>
 
         <p style="color:var(--muted);">
-          Feel free to contact me through email or social media.
+          Feel free to contact me through WhatsApp or social media.
         </p>
 
         <ul class="contact-list">
 
           <li>
-            <strong>Email</strong>
-            <a href="mailto:shambhavibiradar2@gmail.com">
-              shambhavibiradar2@gmail.com
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/918217539549"
+               target="_blank"
+               rel="noopener noreferrer">
+              Chat with me on WhatsApp
             </a>
           </li>
 
@@ -82,22 +84,10 @@
         <p class="eyebrow">Message me</p>
 
         <h2 style="font-size:1.8rem;margin:12px 0 20px;">
-          Send a message
+          Send a message on WhatsApp
         </h2>
 
-        <form
-          action="https://formsubmit.co/shambhavibiradar2@gmail.com"
-          method="POST">
-
-          <!-- Email subject -->
-          <input type="hidden" name="_subject"
-                 value="New Message From Portfolio Website">
-
-          <!-- Email format -->
-          <input type="hidden" name="_template"
-                 value="table">
-
-          <!-- Visitor name -->
+        <form id="whatsapp-form">
           <div>
             <label for="name">Your name</label>
             <input
@@ -108,18 +98,6 @@
               required>
           </div>
 
-          <!-- Visitor email -->
-          <div>
-            <label for="email">Your email</label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              placeholder="Enter your email"
-              required>
-          </div>
-
-          <!-- Visitor message -->
           <div>
             <label for="message">Message</label>
             <textarea
@@ -129,18 +107,17 @@
               required></textarea>
           </div>
 
-          <!-- Submit button -->
           <button class="btn btn-primary"
                   type="submit"
                   style="cursor:pointer;">
-            Send message
+            Continue to WhatsApp
           </button>
 
         </form>
 
         <p class="small-note">
-          Thank you for visiting my portfolio!
-          I'll get back to you as soon as possible.
+          WhatsApp will open with your message filled in. Review it and press
+          Send in WhatsApp to deliver it.
         </p>
 
       </div>
@@ -156,5 +133,21 @@
     </div>
   </footer>
 
+  <script>
+    const whatsappForm = document.getElementById("whatsapp-form");
+
+    whatsappForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const formData = new FormData(whatsappForm);
+      const name = formData.get("name");
+      const message = formData.get("message");
+      const text = `Hello, I'm ${name}.\n\n${message}`;
+      const whatsappUrl =
+        `https://wa.me/918217539549?text=${encodeURIComponent(text)}`;
+
+      window.location.href = whatsappUrl;
+    });
+  </script>
 </body>
 </html>
