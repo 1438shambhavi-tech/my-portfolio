@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,33 +9,152 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header>
     <nav class="nav container" aria-label="Main navigation">
       <a class="logo" href="index.html">shambhavi<span>.</span></a>
-      <ul class="nav-links"><li><a class="" href="index.html">Home</a></li>
-<li><a class="" href="about.html">About</a></li>
-<li><a class="" href="skills.html">Skills</a></li>
-<li><a class="" href="projects.html">Projects</a></li>
-<li><a class="active" href="contact.html">Contact</a></li></ul>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
     </nav>
   </header>
+
   <main>
-    
-<section class="page-hero container"><p class="eyebrow">Let's connect</p><h1>Contact <span class="gradient">Me</span></h1><p>Have an opportunity, feedback or a project idea? I'd be happy to hear from you.</p></section>
-<section class="section container two-col">
-  <div class="card"><p class="eyebrow">Reach out</p><h2 style="font-size:1.8rem;margin:12px 0;">Let's start a conversation.</h2><p style="color:var(--muted);">Add your real contact details and profile links below before publishing this website.</p><ul class="contact-list"><li><strong>Email</strong>1438shambhavi@gmail.com</li><li><strong>LinkedIn</strong><a href="#" aria-label="Add your LinkedIn URL">www.linkedin.com/in/sham-biradar-8b04b53aa</a></li><li><strong>GitHub</strong><a href="#" aria-label="Add your GitHub URL">github.com/1438shambhavi-tech/</a></li></ul></div>
-  <div class="card"><p class="eyebrow">Message me</p><h2 style="font-size:1.8rem;margin:12px 0 20px;">Send a message</h2>
-    <form action="mailto:1438shambhavi@gmail.com" method="post" enctype="text/plain">
-      <div><label for="name">Your name</label><input id="name" name="Name" type="text" placeholder="Enter your name" required></div>
-      <div><label for="email">Your email</label><input id="email" name="Email" type="email" placeholder="Enter your email" required></div>
-      <div><label for="message">Message</label><textarea id="message" name="Message" placeholder="Write your message..." required></textarea></div>
-      <button class="btn btn-primary" type="submit" style="cursor:pointer;">Send message</button>
-    </form>
-    <p class="small-note">This simple form opens the visitor's email app. For a working online form, connect a form service later.</p>
-  </div>
-</section>
+
+    <section class="page-hero container">
+      <p class="eyebrow">Let's connect</p>
+      <h1>Contact <span class="gradient">Me</span></h1>
+      <p>Have an opportunity, feedback or a project idea?
+        I'd be happy to hear from you.</p>
+    </section>
+
+    <section class="section container two-col">
+
+      <!-- CONTACT DETAILS -->
+      <div class="card">
+        <p class="eyebrow">Reach out</p>
+
+        <h2 style="font-size:1.8rem;margin:12px 0;">
+          Let's start a conversation.
+        </h2>
+
+        <p style="color:var(--muted);">
+          Feel free to contact me through email or social media.
+        </p>
+
+        <ul class="contact-list">
+
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:1438shambhavi@gmail.com">
+              1438shambhavi@gmail.com
+            </a>
+          </li>
+
+          <li>
+            <strong>LinkedIn</strong>
+            <a href="https://www.linkedin.com/in/sham-biradar-8b04b53aa"
+               target="_blank">
+              www.linkedin.com/in/sham-biradar-8b04b53aa
+            </a>
+          </li>
+
+          <li>
+            <strong>GitHub</strong>
+            <a href="https://github.com/1438shambhavi-tech/"
+               target="_blank">
+              github.com/1438shambhavi-tech/
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+
+      <!-- MESSAGE FORM -->
+      <div class="card">
+
+        <p class="eyebrow">Message me</p>
+
+        <h2 style="font-size:1.8rem;margin:12px 0 20px;">
+          Send a message
+        </h2>
+
+        <form
+          action="https://formsubmit.co/1438shambhavi@gmail.com"
+          method="POST">
+
+          <!-- Email subject -->
+          <input type="hidden" name="_subject"
+                 value="New Message From Portfolio Website">
+
+          <!-- Email format -->
+          <input type="hidden" name="_template"
+                 value="table">
+
+          <!-- Visitor name -->
+          <div>
+            <label for="name">Your name</label>
+            <input
+              id="name"
+              name="Name"
+              type="text"
+              placeholder="Enter your name"
+              required>
+          </div>
+
+          <!-- Visitor email -->
+          <div>
+            <label for="email">Your email</label>
+            <input
+              id="email"
+              name="Email"
+              type="email"
+              placeholder="Enter your email"
+              required>
+          </div>
+
+          <!-- Visitor message -->
+          <div>
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="Message"
+              placeholder="Write your message..."
+              required></textarea>
+          </div>
+
+          <!-- Submit button -->
+          <button class="btn btn-primary"
+                  type="submit"
+                  style="cursor:pointer;">
+            Send message
+          </button>
+
+        </form>
+
+        <p class="small-note">
+          Thank you for visiting my portfolio!
+          I'll get back to you as soon as possible.
+        </p>
+
+      </div>
+
+    </section>
 
   </main>
-  <footer><div class="container footer-inner"><span>© 2026 Shambhavi. All rights reserved.</span><span>Designed & built with HTML and CSS.</span></div></footer>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Shambhavi. All rights reserved.</span>
+      <span>Designed & built with HTML and CSS.</span>
+    </div>
+  </footer>
+
 </body>
 </html>
