@@ -69,7 +69,7 @@ h1 span, .gradient { background: linear-gradient(100deg, var(--accent), var(--ac
 .track { height: 8px; border-radius: 20px; background: #302a3d; overflow: hidden; }
 .track span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
 .project-card { display: flex; flex-direction: column; min-height: 230px; }
-.project-card > .btn { margin-top: 16px; }
+.project-card > .btn { margin-top: auto; }
 .project-card .tag-list { margin-top: auto; padding-top: 18px; }
 .project-video { width: 100%; aspect-ratio: 16 / 9; margin-top: 16px; border-radius: 12px; background: #000; }
 .project-number { color: var(--accent); font: 800 1.8rem 'Manrope', sans-serif; }
